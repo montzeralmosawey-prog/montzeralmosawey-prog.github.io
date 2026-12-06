@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.montzeralmosawey_prog.twa",
+        "sha256_cert_fingerprints": ["2C:C4:75:85:59:C6:87:A1:41:F6:86:2C:B4:36:D7:6F:FF:4C:C4:64:32:12:C2:BD:9D:E9:E3:76:23:B9:8D:AB"]
+      }
+    }]
